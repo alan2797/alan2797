@@ -9,30 +9,35 @@
 - **Celular:** +591 60003467
 ---
 
+---
+
 ## 🚀 Tecnologías principales
-- **Frontend:** Angular, TypeScript  
-- **Backend:** NestJS, .NET Core  
-- **Lenguajes:** TypeScript, C#
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,ts,nestjs,dotnet" />
+</p>
 
 ---
 
 ## 🛠️ Tecnologías secundarias
-- **Frontend:** React, React Native  
-- **Backend:** PHP, Laravel, Spring Boot  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,reactnative,php,laravel,spring" />
+</p>
 
 ---
 
 ## 🗄️ Bases de datos
-- PostgreSQL  
-- MySQL  
-- Informix  
-- SQL Server  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql" />
+  <img src="https://img.shields.io/badge/Informix-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL%20Server-red?style=for-the-badge" />
+</p>
 
 ---
 
 ## ☁️ Nube y despliegue
-- **Cloud:** AWS (conocimientos básicos), S3  
-- **DevOps:** Docker, Docker Compose
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker" />
+</p>
 
 ---
 
@@ -42,5 +47,12 @@
 - 📚 Aprendizaje constante y actualización tecnológica.  
 
 ---
+## 📊 Tecnologías más usadas por mí
+### 📌 GitHub Stats
+![Vladímir's GitHub stats](https://github-readme-stats.vercel.app/api?username=alan2797&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alan2797&layout=compact&theme=tokyonight)
 
+---
+
+---
 
