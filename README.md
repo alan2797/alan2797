@@ -3,6 +3,10 @@
 💻 **Ingeniero en Sistemas** con más de **6 años de experiencia laboral** en desarrollo de software, participando en **proyectos de gran impacto**.  
 📌 Me caracterizo por aplicar **buenas prácticas de código**, fomentar una **comunicación efectiva** y promover la **colaboración en equipo**.
 
+## 📫 Contacto
+- **LinkedIn:** https://linkedin.com/in/vladimir-vasquez
+- **Correo:** vasquezvladimir169@gmail.com
+- **Celular:** +591 60003467
 ---
 
 ## 🚀 Tecnologías principales
@@ -39,6 +43,4 @@
 
 ---
 
-## 📫 Contacto
-- **LinkedIn:** [linkedin.com/in/vladimirvasquez](https://linkedin.com/in/vladimirvasquez)  
-- **Correo:** tu-email@ejemplo.com  
+
