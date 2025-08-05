@@ -11,31 +11,13 @@
 
 ---
 
-## 🚀 Tecnologías principales
+## 🚀 Tecnologías
 <p align="left">
   <img src="https://skillicons.dev/icons?i=angular,ts,nestjs,dotnet" />
-</p>
-
----
-
-## 🛠️ Tecnologías secundarias
-<p align="left">
   <img src="https://skillicons.dev/icons?i=react,reactnative,php,laravel,spring" />
-</p>
-
----
-
-## 🗄️ Bases de datos
-<p align="left">
   <img src="https://skillicons.dev/icons?i=postgresql,mysql" />
   <img src="https://img.shields.io/badge/Informix-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SQL%20Server-red?style=for-the-badge" />
-</p>
-
----
-
-## ☁️ Nube y despliegue
-<p align="left">
   <img src="https://skillicons.dev/icons?i=aws,docker" />
 </p>
 
